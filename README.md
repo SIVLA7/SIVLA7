@@ -8,3 +8,4 @@ I bridge **Product Strategy**, **UI/UX Design Systems**, and **AI-Accelerated En
 
 **Core Stack & Competencies:**  
 `Product Management` · `System Architecture` · `Design Systems` · `React 19` · `TypeScript` · `Three.js / WebGL` · `Tailwind CSS` · `AI Prototyping`
+ 
